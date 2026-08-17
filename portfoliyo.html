@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Krishna Parmar — MERN Stack Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+</head>
+<link rel="stylesheet" href="style.css">
+
+<body>
+
+    <nav>
+        <div class="tabbar">
+            <div class="dots"><span></span><span></span><span></span></div>
+            <div class="tabs" id="tabs">
+                <a class="tab active" href="#home" data-tab="home">home.jsx</a>
+                <a class="tab" href="#about" data-tab="about">about.md</a>
+                <a class="tab" href="#skills" data-tab="skills">skills.json</a>
+                <a class="tab" href="#projects" data-tab="projects">projects.js</a>
+                <a class="tab" href="#resume" data-tab="resume">resume.pdf</a>
+                <a class="tab" href="#contact" data-tab="contact">contact.js</a>
+            </div>
+            <a href="krishna_parmar_resume.pdf" download class="resume-btn">Download CV</a>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <div class="hero-grid">
+            <div class="hero-copy">
+                <p class="kicker mono">Hi, my name is</p>
+                <h1>Krishna Parmar <br><span>builds full-stack apps.</span></h1>
+                <p>B.Tech CSE student specialising in the MERN stack. I build responsive interfaces, wire up REST APIs, and I'm currently deep in Docker, Kubernetes and CI/CD — with an eye on AI/ML and cloud-native systems.</p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">View Projects →</a>
+                    <a href="#contact" class="btn btn-ghost">Get In Touch</a>
+                </div>
+                <div class="status-line">
+                    <span><span class="status-dot"></span>Indore, India</span>
+                    <span><span class="status-dot" style="background:var(--amber)"></span>Open to opportunities</span>
+                    <span><span class="status-dot" style="background:#82aaff"></span>B.Tech CSE · 2022–2026</span>
+                </div>
+            </div>
+            <div class="editor reveal" id="editorCard">
+                <div class="editor-bar">
+                    <div class="dots"><span></span><span></span><span></span></div>
+                    <span style="margin-left:10px;">developer.js</span>
+                </div>
+                <div class="editor-body" id="typedCode"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+        <p class="section-tag reveal">about</p>
+        <h2 class="reveal">Who I am</h2>
+        <div class="about-grid">
+            <div class="about-text reveal">
+                <p>I'm a <strong>Computer Science Engineering</strong> student at Sushila Devi Bansal College of Engineering, Indore, graduating in 2026 with a CGPA of <strong>7.85</strong>.</p>
+                <p>My hands-on experience is in <strong>MERN stack development</strong> — I've shipped a video streaming platform and an online meeting application, both with real database schemas and working frontends in React.</p>
+                <p>Right now I'm expanding into <strong>Docker, Kubernetes and CI/CD</strong>, and I'm genuinely curious about where <strong>AI/ML</strong> meets cloud-native infrastructure.</p>
+                <div class="stat-row">
+                    <div class="stat"><b>7.85</b><span>CGPA (CSE)</span></div>
+                    <div class="stat"><b>2</b><span>Major Projects</span></div>
+                    <div class="stat"><b>5★</b><span>C++ on HackerRank</span></div>
+                </div>
+            </div>
+            <div class="timeline reveal">
+                <div class="timeline-item">
+                    <h4>B.E. Computer Science Engineering</h4>
+                    <div class="meta">Sushila Devi Bansal College of Engineering, Indore · 2022–2026</div>
+                    <p>CGPA 7.85</p>
+                </div>
+                <div class="timeline-item">
+                    <h4>12th Standard</h4>
+                    <div class="meta">Barfani Dham Academy, Indore · 2020–2021</div>
+                    <p>88.6%</p>
+                </div>
+                <div class="timeline-item">
+                    <h4>10th Standard</h4>
+                    <div class="meta">Shree Aaiji Convent H.S. School, Lonsara · 2018–2019</div>
+                    <p>86.8%</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+        <p class="section-tag reveal">skills</p>
+        <h2 class="reveal">What I work with</h2>
+        <div class="skills-grid">
+            <div class="skill-card reveal">
+                <div class="cat">Programming Language</div>
+                <div class="chip-row"><span class="chip">JavaScript</span></div>
+            </div>
+            <div class="skill-card reveal">
+                <div class="cat">Frontend</div>
+                <div class="chip-row">
+                    <span class="chip">React.js</span><span class="chip">HTML5</span><span class="chip">CSS3</span>
+                </div>
+            </div>
+            <div class="skill-card reveal">
+                <div class="cat">Database</div>
+                <div class="chip-row"><span class="chip">MongoDB</span></div>
+            </div>
+            <div class="skill-card reveal">
+                <div class="cat">Tooling</div>
+                <div class="chip-row">
+                    <span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">Postman</span>
+                </div>
+            </div>
+            <div class="skill-card reveal">
+                <div class="cat">Currently Learning</div>
+                <div class="chip-row">
+                    <span class="chip learning">Docker</span><span class="chip learning">Kubernetes</span><span class="chip learning">CI/CD</span>
+                </div>
+            </div>
+            <div class="skill-card reveal">
+                <div class="cat">Interest Area</div>
+                <div class="chip-row">
+                    <span class="chip learning">AI / ML</span><span class="chip learning">Cloud-Native</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+        <p class="section-tag reveal">projects</p>
+        <h2 class="reveal">Things I've built</h2>
+        <div class="project-list">
+            <div class="project-card reveal">
+                <div class="project-num">01</div>
+                <div>
+                    <h3>Online Meeting Platform</h3>
+                    <div class="stack">
+                        <span>MongoDB</span><span>Express.js</span><span>React.js</span><span>Node.js</span><span>HTML5</span><span>CSS3</span>
+                    </div>
+                    <ul>
+                        <li>Developed a responsive frontend for video calling and chat using React.js and CSS.</li>
+                        <li>Designed user-friendly interfaces for real-time meeting functionality.</li>
+                        <li>Managed user and meeting data in MongoDB for efficient storage and retrieval.</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="project-card reveal">
+                <div class="project-num">02</div>
+                <div>
+                    <h3>PlayTube — Video Streaming Platform</h3>
+                    <div class="stack">
+                        <span>MongoDB</span><span>Express.js</span><span>React.js</span><span>Node.js</span><span>HTML5</span><span>CSS3</span>
+                    </div>
+                    <ul>
+                        <li>Built a responsive React.js frontend for upload, playback, likes, shares and subscriptions.</li>
+                        <li>Designed MongoDB schemas for users, videos and subscription data.</li>
+                        <li>Integrated AI-powered search to improve video discovery and user experience.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ACHIEVEMENTS -->
+    <section id="achievements">
+        <p class="section-tag reveal">achievements</p>
+        <h2 class="reveal">Certifications & wins</h2>
+        <div class="ach-grid">
+            <div class="ach-card reveal">
+                <h4>5★ C++ — HackerRank</h4>
+                <p>Demonstrated strong problem-solving and programming skills.</p>
+            </div>
+            <div class="ach-card reveal">
+                <h4>NPTEL DBMS Certification</h4>
+                <p>Completed Jul–Sep 2024, covering database management systems.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- RESUME -->
+    <section id="resume">
+        <p class="section-tag reveal">resume</p>
+        <h2 class="reveal">Read the full story</h2>
+        <div class="resume-box reveal">
+            <div>
+                <h3>Krishna Parmar — Resume</h3>
+                <p>Full breakdown of my education, projects, skills and achievements in one PDF.</p>
+            </div>
+            <a href="krishna_parmar_resume.pdf" download class="btn btn-primary">Download PDF ↓</a>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <p class="section-tag reveal">contact</p>
+        <h2 class="reveal">Let's build something</h2>
+        <div class="contact-grid">
+            <div class="contact-list reveal">
+                <a class="contact-item" href="mailto:kkrkrishna515@gmail.com">
+                    <div class="ico">@</div>
+                    <div>
+                        <div class="label">EMAIL</div>
+                        <div class="value">kkrkrishna515@gmail.com</div>
+                    </div>
+                </a>
+                <a class="contact-item" href="tel:+916266992006">
+                    <div class="ico">☎</div>
+                    <div>
+                        <div class="label">PHONE</div>
+                        <div class="value">+91-6266992006</div>
+                    </div>
+                </a>
+                <div class="contact-item">
+                    <div class="ico">◎</div>
+                    <div>
+                        <div class="label">LOCATION</div>
+                        <div class="value">Indore, India</div>
+                    </div>
+                </div>
+            </div>
+            <form class="reveal" onsubmit="event.preventDefault(); alert('Thanks! This is a demo form — connect it to a backend or a service like Formspree to receive real messages.');">
+                <label class="mono">NAME</label>
+                <input type="text" placeholder="Your name" required>
+                <label class="mono">EMAIL</label>
+                <input type="email" placeholder="you@example.com" required>
+                <label class="mono">MESSAGE</label>
+                <textarea rows="4" placeholder="Say hello..." required></textarea>
+                <button type="submit" class="btn btn-primary" style="border:none; cursor:pointer; align-self:flex-start;">Send Message →</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <span>© 2026 Krishna Parmar</span>
+        <div class="status-bar">
+            <span>Ln 42, Col 7</span>
+            <span>UTF-8</span>
+            <span>Docker: learning</span>
+            <span>Built with HTML · CSS · JS</span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
